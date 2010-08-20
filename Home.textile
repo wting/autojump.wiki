@@ -37,7 +37,8 @@ The "key weight" reflects the amount of time you spend in a directory.
 
 *FEEDBACK*
 
-For any feedback, please post to the autojump mailing list / forum : http://n2.nabble.com/autojump-f2340094.html
+For any feedback, please post to the "autojump mailing list / forum":forum
+[forum]http://n2.nabble.com/autojump-f2340094.html
 
 *AUTHOR*
 
