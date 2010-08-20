@@ -66,4 +66,4 @@ For now I have packaged autojump for arch linux. It is available from the AUR. T
 
     yaourt -S autojump
 
-I would be very interested by pacakges for other distros. If you think you can help me with the packaging, please contact me!
+I would be very interested by pacakges for other distros. If you think you can help me with the packaging, please contact me! Note that apart from bash(zsh) and python, autojump doesn't have any dependencies.
