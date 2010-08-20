@@ -12,6 +12,8 @@ typing:
 where dirspec is a few characters of the directory you want to jump to. It will jump to the most used  directory  whose
 name matches the pattern given in dirspec.
 
+Autojump supports tab-completion. Try it!
+
 *EXAMPLES*
 
        <b>j</b> mp3
