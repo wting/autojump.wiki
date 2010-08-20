@@ -14,6 +14,11 @@ name matches the pattern given in dirspec.
 
 Autojump supports tab-completion. Try it!
 
+Pierre Gueth contributed a very nice applet for freedesktop desktops (Gnome/KDE/...). It is called "jumpapplet", try it!
+
+Thanks to Simon Marache-Francisco's outstanding work, autojump now works perfectly with zsh.
+
+
 *EXAMPLES*
 
 <b>j</b> mp3
@@ -55,9 +60,12 @@ Manual installation of autojump is very simple: copy autojump to /usr/bin, autoj
 For any feedback, please post to the "autojump mailing list / forum":forum
 [forum]http://n2.nabble.com/autojump-f2340094.html
 
-*AUTHOR*
+*AUTHORS*
 
 Joel Schaerer (joel.schaerer (at) laposte.net)
+Autojump applet written by Pierre Gueth
+Zsh support: Simon Marache-Francisco
+Install script written by Daniel Jackoway and others.
 
 *LICENSE*
 
