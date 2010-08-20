@@ -54,14 +54,9 @@ Manual installation of autojump is very simple: copy autojump to /usr/bin, autoj
 
     source /etc/profile
 
-*FEEDBACK*
-
-For any feedback, please post to the "autojump mailing list / forum":forum
-[forum]http://n2.nabble.com/autojump-f2340094.html
-
 *AUTHORS*
 
-Joel Schaerer (joel.schaerer (at) laposte.net)
+Joel Schaerer (joel.schaerer (at) laposte.net) <-- don't hesitate to send feedback!
 Autojump applet written by Pierre Gueth
 Zsh support: Simon Marache-Francisco
 Install script written by Daniel Jackoway and others.
