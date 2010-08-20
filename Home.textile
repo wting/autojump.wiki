@@ -42,8 +42,7 @@ The "key weight" reflects the amount of time you spend in a directory.
 
 *DOWNLOAD*
 
-If the github downloads don't work for you, you can get autojump "here":autodedi
-[autodedi]http://sd-12155.dedibox.fr/~joel/public/autojump.tar.gz
+Use the github dowloads to get the latest release, or use git to get the bleeding edge version (should usually work)
 
 *INSTALLATION*
 
