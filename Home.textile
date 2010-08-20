@@ -59,6 +59,9 @@ Install script written by Daniel Jackoway and others.
 
 autojump is distributed under the terms of the GPL, version 3.
 
+*DONATIONS*
+
+If you like autojump, you can (but there is really no pressure to do so!) make a small donation using the "flattr this" button on top of this page.
 
 *PACKAGING*
 
