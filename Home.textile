@@ -16,11 +16,11 @@ Autojump supports tab-completion. Try it!
 
 *EXAMPLES*
 
-       <b>j</b> mp3
+<b>j</b> mp3
 
 could jump to "/home/gwb/my mp3 collection", if that is the directory in which you keep your mp3s.
 
-       <b>jstat</b>
+<b>jstat</b>
 
 will print out something in the lines of:
 
