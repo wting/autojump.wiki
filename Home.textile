@@ -62,8 +62,8 @@ autojump is distributed under the terms of the GPL, version 3.
 
 *PACKAGING*
 
-For now I have packaged autojump for arch linux. It is available from the AUR. To install, type:
+For Arch Linux it is available from the [community] repository. To install, type:
 
-    yaourt -S autojump
+    pacman -S autojump
 
 I would be very interested by pacakges for other distros. If you think you can help me with the packaging, please contact me! Note that apart from bash(zsh) and python, autojump doesn't have any dependencies.
