@@ -20,7 +20,7 @@ Autojump supports tab-completion. Try it!
 
 could jump to "/home/gwb/my mp3 collection", if that is the directory in which you keep your mp3s.
 
-<b>jstat</b>
+<b>jumpstat</b>
 
 will print out something in the lines of:
 
