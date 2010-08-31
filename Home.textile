@@ -26,14 +26,14 @@ could jump to "/home/gwb/my mp3 collection", if that is the directory in which y
 
 will print out something in the lines of:
 
-       ...
+       @...
        54.5:	/home/shared/musique
        60.0:	/home/joel/workspace/coolstuff/glandu
        83.0:	/home/joel/workspace/abs_user/autojump
        96.9:	/home/joel/workspace/autojump
        141.8:	/home/joel/workspace/vv
        161.7:	/home/joel
-       Total key weight: 1077
+       Total key weight: 1077@
 
 The "key weight" reflects the amount of time you spend in a directory.
 
