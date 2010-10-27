@@ -72,7 +72,7 @@ For Arch Linux it is available from the [community] repository. To install, type
 
     ```pacman -S autojump```
 
-Olivier Mehani wrote an [[ebuild for gentoo|http://scm.narf.ssji.net/svn/gentoo-portage/browser/app-shells/autojump/autojump-12.ebuild]]. Thanks!
+Olivier Mehani wrote an [[ebuild for gentoo|http://scm.narf.ssji.net/svn/gentoo-portage/browser/app-shells/autojump/autojump-12.ebuild]]. Thanks! It should now be integrated to portage, so you should be able to emerge it directly.
 
 Binh Nguyen kindly provides a [[build script for Slackware|http://slackbuilds.org/repository/13.1/system/autojump/]]
 
