@@ -74,6 +74,8 @@ For Arch Linux it is available from the [community] repository. To install, type
 
 Olivier Mehani wrote an [[ebuild for gentoo|http://scm.narf.ssji.net/svn/gentoo-portage/browser/app-shells/autojump/autojump-12.ebuild]]. Thanks! It should now be integrated to portage, so you should be able to emerge it directly.
 
+Autojump is officially supported in the rolling-release branch of Frugalware. Thanks to Fabien Bourgeois for making the package!
+
 Binh Nguyen kindly provides a [[build script for Slackware|http://slackbuilds.org/repository/13.1/system/autojump/]]
 
 A package for Debian is [[on the way|http://ftp-master.debian.org/new/autojump_11-1.html]].
