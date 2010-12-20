@@ -74,6 +74,8 @@ For Arch Linux it is available from the [community] repository. To install, type
 
 Autojump is now officially a part of Debian Sid, thanks to Tanguy Ortolo's work.
 
+Thibault North contributed [[packages for Fedora|http://tnorth.fedorapeople.org/]]. Work is underway to get them included in the distro.
+
 Olivier Mehani wrote an [[ebuild for gentoo|http://scm.narf.ssji.net/svn/gentoo-portage/browser/app-shells/autojump/autojump-12.ebuild]]. Thanks! It should now be integrated to portage, so you should be able to emerge it directly.
 
 Autojump is officially supported in the rolling-release branch of Frugalware. Thanks to Fabien Bourgeois for making the package!
