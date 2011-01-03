@@ -72,7 +72,7 @@ For Arch Linux it is available from the [community] repository. Unfortunately, d
 
 Autojump is now officially a part of Debian Sid, thanks to Tanguy Ortolo's work.
 
-Thibault North contributed [[packages for Fedora|http://tnorth.fedorapeople.org/]]. Work is underway to get them included in the distro.
+Thibault North contributed packages for Fedora. They should now be included in the distro. You can also install autojump on Redhat/CentOS using the EL5 / EL6 repos.
 
 Olivier Mehani wrote an [[ebuild for gentoo|http://scm.narf.ssji.net/svn/gentoo-portage/browser/app-shells/autojump/autojump-12.ebuild]]. Thanks! It should now be integrated to portage, so you should be able to emerge it directly.
 
