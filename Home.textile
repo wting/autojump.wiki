@@ -68,7 +68,7 @@ If you like autojump, you can (but there is really no pressure to do so!) make a
 
 *PACKAGING*
 
-For Arch Linux it is available from the [community] repository. Unfortunately, due to [[a bug in Arch's packaging of bash|https://bugs.archlinux.org/task/22161?only_watched=1&type[0]=&sev[0]=&due[0]=&cat[0]=&status[0]=open&percent[0]=&reported[0]=]], the Arch package is broken at the moment. Please vote on the bug if you want to see it fixed faster!
+For Arch Linux it is available from the [community] repository. Until Feb, 2011 there was [[a bug in Arch's packaging of bash|https://bugs.archlinux.org/task/22161?only_watched=1&type[0]=&sev[0]=&due[0]=&cat[0]=&status[0]=open&percent[0]=&reported[0]=]], this has now been resolved.  Make sure your bash package is at least bash-4.1.009-4.
 
 Autojump is now officially a part of Debian Sid, thanks to Tanguy Ortolo's work.
 
