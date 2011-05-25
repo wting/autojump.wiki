@@ -68,18 +68,18 @@ If you like autojump, you can (but there is really no pressure to do so!) make a
 
 *PACKAGING*
 
-For Arch Linux it is available from the [community] repository. Until Feb, 2011 there was [[a bug in Arch's packaging of bash|https://bugs.archlinux.org/task/22161?only_watched=1&type[0]=&sev[0]=&due[0]=&cat[0]=&status[0]=open&percent[0]=&reported[0]=]], this has now been resolved.  Make sure your bash package is at least bash-4.1.009-4.
+For *Arch Linux* it is available from the [community] repository. Until Feb, 2011 there was [[a bug in Arch's packaging of bash|https://bugs.archlinux.org/task/22161?only_watched=1&type[0]=&sev[0]=&due[0]=&cat[0]=&status[0]=open&percent[0]=&reported[0]=]], this has now been resolved.  Make sure your bash package is at least bash-4.1.009-4.
 
-Autojump is now officially a part of Debian Sid, thanks to Tanguy Ortolo's work.
+Autojump is now officially a part of *Debian* Sid, thanks to Tanguy Ortolo's work.
 
-Thibault North contributed packages for Fedora. They should now be included in the distro. You can also install autojump on Redhat/CentOS using the EL5 / EL6 repos.
+Thibault North contributed packages for *Fedora*. They should now be included in the distro. You can also install autojump on *Redhat/CentOS* using the EL5 / EL6 repos.
 
-Olivier Mehani wrote an [[ebuild for gentoo|http://scm.narf.ssji.net/svn/gentoo-portage/browser/app-shells/autojump/autojump-12.ebuild]]. Thanks! It should now be integrated to portage, so you should be able to emerge it directly.
+Olivier Mehani wrote an [[ebuild for *Gentoo*|http://scm.narf.ssji.net/svn/gentoo-portage/browser/app-shells/autojump/autojump-12.ebuild]]. Thanks! It should now be integrated to portage, so you should be able to emerge it directly.
 
-Autojump is officially supported in the rolling-release branch of Frugalware. Thanks to Fabien Bourgeois for making the package!
+Autojump is officially supported in the rolling-release branch of *Frugalware*. Thanks to Fabien Bourgeois for making the package!
 
-Binh Nguyen kindly provides a [[build script for Slackware|http://slackbuilds.org/repository/13.1/system/autojump/]]
+Binh Nguyen kindly provides a [[build script for *Slackware*|http://slackbuilds.org/repository/13.1/system/autojump/]]
 
-Autojump is also available on [[Macports|https://trac.macports.org/browser/trunk/dports/sysutils/autojump/Portfile]]
+Autojump is also available on [[*Macports*|https://trac.macports.org/browser/trunk/dports/sysutils/autojump/Portfile]]
 
 I would be very interested by packages for other distros. If you think you can help me with the packaging, please contact me! Note that apart from bash(zsh) and python, autojump doesn't have any dependencies.
