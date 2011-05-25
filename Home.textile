@@ -80,6 +80,6 @@ Autojump is officially supported in the rolling-release branch of *Frugalware*. 
 
 Binh Nguyen kindly provides a "build script for *Slackware*":http://slackbuilds.org/repository/13.1/system/autojump/
 
-Autojump is also available on *Macports*:https://trac.macports.org/browser/trunk/dports/sysutils/autojump/Portfile
+Autojump is also available on "*Macports*":https://trac.macports.org/browser/trunk/dports/sysutils/autojump/Portfile
 
 I would be very interested by packages for other distros. If you think you can help me with the packaging, please contact me! Note that apart from bash(zsh) and python, autojump doesn't have any dependencies.
