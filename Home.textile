@@ -51,6 +51,8 @@ Manual installation of autojump is very simple: copy autojump to /usr/bin, autoj
 
     ```source /etc/profile```
 
+If you do not have root access to your machine, copy @autojump@ to a directory that is in the @PATH@ (for example, @$HOME/local/bin@), copy @autojump.bash@ somewhere convenient, and add @source /path/to/autojump.bash@ in your @.bashrc@.
+
 *AUTHORS*
 
 Joel Schaerer (joel.schaerer (at) laposte.net) <-- don't hesitate to send feedback!
