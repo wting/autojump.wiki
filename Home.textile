@@ -86,7 +86,7 @@ Autojump is also available on "*Macports*":https://trac.macports.org/browser/tru
 
 *Homebrew* has a formula for Autojump, simply ```brew install autojump```
 
-temporrary way io install autojump
+temporary way io install autojump
 ```bash
 
 cd /usr/local
