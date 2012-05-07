@@ -1,5 +1,4 @@
 <b>Autojump: a cd command that learns</b><a href="http://flattr.com/thing/52284/Autojump-a-cd-command-that-learns" target="_blank">
-<img src="http://api.flattr.com/button/button-static-50x60.png" alt="Flattr this" title="Flattr this" align="right" border="10" /></a>
 
 For a quick introduction to Autojump, see [[this video.|http://www.youtube.com/watch?v=tnNyoMGnbKg]]
 
@@ -63,10 +62,6 @@ Install script written by Daniel Jackoway and others.
 *LICENSE*
 
 autojump is distributed under the terms of the GPL, version 3.
-
-*DONATIONS*
-
-If you like autojump, you can (but there is really no pressure to do so!) make a small donation using the "flattr this" button on top of this page. You can also make a small [[bitcoin|http://www.bitcoin.org/]] donation to the following address: 16RQWifjN68T3BP5wvpZSev9CbUMkMBcEJ . If you do, don't hesitate to drop me a word by email; otherwise, I have no way to say thanks!
 
 *PACKAGING*
 
