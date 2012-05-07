@@ -54,10 +54,13 @@ If you do not have root access to your machine, copy @autojump@ to a directory t
 
 *AUTHORS*
 
-Joel Schaerer (joel.schaerer (at) laposte.net) <-- don't hesitate to send feedback!
+Joel Schaerer
+William Ting
 Autojump applet written by Pierre Gueth
 Zsh support: Simon Marache-Francisco
 Install script written by Daniel Jackoway and others.
+
+Contact us: autojump@googlegroups.com
 
 *LICENSE*
 
