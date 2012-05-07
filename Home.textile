@@ -82,6 +82,8 @@ Autojump is officially supported in the rolling-release branch of *Frugalware*. 
 
 Binh Nguyen kindly provides a "build script for *Slackware*":http://slackbuilds.org/repository/13.1/system/autojump/
 
+Thanks to Neeraj Verma's work, autojump is available as an official port for FreeBSD.
+
 Autojump is also available on "*Macports*":https://trac.macports.org/browser/trunk/dports/sysutils/autojump/Portfile
 
 *Homebrew* has a formula for Autojump, simply ```brew install autojump```
