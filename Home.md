@@ -1,7 +1,5 @@
 ## This wiki is rarely updated. Please refer to the [readme.md](https://github.com/joelthelion/autojump#name) or man pages for up to date documentation.
 
------------------------------------------------------------------------------
-
 # Autojump: a cd command that learns
 
 For a quick introduction to Autojump, see [this video](http://www.youtube.com/watch?v=tnNyoMGnbKg).
