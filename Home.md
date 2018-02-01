@@ -41,7 +41,7 @@ The "key weight" reflects the amount of time you spend in a directory.
 
 ## DOWNLOAD
 
-Use the [[github dowloads|http://github.com/joelthelion/autojump/downloads]] to get the latest release, or use git to get the bleeding edge version (should usually work)
+Use the [[github downloads|http://github.com/joelthelion/autojump/downloads]] to get the latest release, or use git to get the bleeding edge version (should usually work)
 
 ## INSTALLATION
 
